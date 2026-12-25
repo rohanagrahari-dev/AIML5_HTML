@@ -1,0 +1,28 @@
+.div{
+    box-shadow: 5px 5px 10px 3px grey;
+    display: flex;
+}
+.container{
+    font-color: white;
+    line-height: 50px;
+    text-align: center;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+}
+.logo{
+    box-shadow: 5px 5px 10px 3px grey;
+    height: 250px;
+    width: 150px;
+    padding: 10px;
+    margin: auto;
+    text-align: center;
+}
+.circle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(81, 159, 207);
+    border-radius: 100%;
+}

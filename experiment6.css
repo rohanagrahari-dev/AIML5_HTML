@@ -1,0 +1,47 @@
+.outer {
+    width: 800px;
+    margin: auto;
+    text-align: center;
+    border: 2px solid black;
+    padding: 10px;
+
+}
+
+.outer h1 {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.inner {
+    width: 300px;
+    padding: 15px;
+    margin: 30px auto;
+    border: 2px solid gray;
+}
+
+.inner img {
+    width: 250px;
+    height: 180px;
+}
+
+h2 {
+    color: black;
+}
+
+p {
+    color: gray;
+}
+
+h3 {
+    color: green;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: blue;
+}
